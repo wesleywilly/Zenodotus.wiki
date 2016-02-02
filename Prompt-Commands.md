@@ -22,5 +22,5 @@
 ***
 `-s <file url> => Save the results in a text file [JSONOBject]`
 
-# Sample
+# Example of use
 `java -jar zenodotus-1.1.1.jar -gci actor al_pacino -s alpacinodata.json`
